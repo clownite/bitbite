@@ -7439,6 +7439,8 @@ body { background: #0c1008; }
   max-height: none;
   object-fit: fill;
   object-position: center;
+  image-rendering: pixelated;
+  image-rendering: crisp-edges;
 }
 
 /* One closed shell. The screen sits in a dark lip that meets on all four sides. */
@@ -8096,7 +8098,8 @@ html, body, #root { background: #000 !important; }
   width: 100%;
   height: auto;
   display: block;
-  image-rendering: auto;
+  image-rendering: pixelated;
+  image-rendering: crisp-edges;
   pointer-events: none;
   user-select: none;
 }
@@ -8235,13 +8238,13 @@ html, body, #root { background: #000 !important; }
   82%, 100% { transform: scale(0); opacity: 0; }
 }
 .life-egg.is-photo {
-  width: 118px;
+  width: 72px;
   height: auto;
-  margin-left: -59px;
+  margin-left: -36px;
 }
 .life-egg.is-photo.is-mini {
-  width: 56px;
-  margin-left: -28px;
+  width: 40px;
+  margin-left: -20px;
 }
 .gb-slot-caption {
   position: absolute;
@@ -8333,7 +8336,8 @@ html, body, #root { background: #000 !important; }
   position: relative;
   display: block;
   width: 84px;
-  image-rendering: auto;
+  image-rendering: pixelated;
+  image-rendering: crisp-edges;
 }
 .kin-portrait-img {
   width: 100%;
@@ -8341,6 +8345,8 @@ html, body, #root { background: #000 !important; }
   display: block;
   object-fit: contain;
   object-position: center bottom;
+  image-rendering: pixelated;
+  image-rendering: crisp-edges;
   pointer-events: none;
 }
 .life-egg-live {

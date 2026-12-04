@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState, type CSSProperties } from "react";
 import { useFarm } from "../components/PetFarmButton";
-import { petCombat, petDef } from "../pet/catalog";
+import { formatRate, petCombat, petDef } from "../pet/catalog";
 import { personalPetNumber, petOwnerId } from "../pet/number";
 import { getPet, gramCost, PET_TAP_RECHARGE_MS, petTapStatus, subscribePet, xpLabel, type PetState, type TapHeart } from "../pet/petProgress";
 import { startStagePayment } from "../pet/payPet";
@@ -459,7 +459,7 @@ export function LabPage({
             <div className="gb-home-xp" data-testid="home-xp">{xpLabel(pet)}</div>
             <div className="gb-farm">
               <div>{t("pet.farm")} {formatCrumbs(farm.pending)}</div>
-              <div>{formatCrumbs(farm.cap)} / day</div>
+              <div>{formatRate(farm.cap)} / day</div>
             </div>
             <div className="gb-claim-row">
               <button
